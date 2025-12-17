@@ -1,0 +1,16 @@
+flight_id,airline,source,destination,fare,booking_date
+104,Vistara,Delhi,Bangalore,6000,2024-03-06
+108,Vistara,Kolkata,Delhi,6200,2024-03-11
+112,Vistara,Mumbai,Bangalore,5900,2024-03-20
+119,Vistara,Chennai,Bangalore,5800,2024-04-05
+123,Vistara,Delhi,Chennai,5900,2024-04-11
+127,Vistara,Chennai,Delhi,6000,2024-04-17
+131,Vistara,Kolkata,Mumbai,6100,2024-04-22
+135,Vistara,Delhi,Mumbai,5800,2024-04-28
+139,Vistara,Delhi,Bangalore,6000,2024-05-04
+143,Vistara,Bangalore,Delhi,5700,2024-05-09
+147,Vistara,Mumbai,Chennai,5800,2024-05-15
+151,Vistara,Delhi,Mumbai,6000,2024-05-20
+155,Vistara,Kolkata,Mumbai,5900,2024-05-24
+159,Vistara,Delhi,Kolkata,6000,2024-05-29
+163,Vistara,Chennai,Delhi,5900,2024-06-02
